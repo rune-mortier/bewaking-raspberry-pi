@@ -1,0 +1,24 @@
+# Geheimen
+.env
+**/local.settings.json
+
+# Gegevens (foto's, database, gezichtsgegevens)
+data/
+*.npy
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# .NET
+bin/
+obj/
+.vs/
+*.user
+
+# Azure-publicatie (bevat jouw abonnements- en resource-ID's)
+**/PublishProfiles/
+**/ServiceDependencies/
+**/serviceDependencies*.json

@@ -1,0 +1,12 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "dotnet-isolated",
+    "IoTHubConnectionString": "<Event Hub-compatibel eindpunt>",
+    "EventHubName": "<naam van het eindpunt>",
+    "SqlConnectionString": "<verbindingsreeks van Azure SQL>",
+    "VisionEndpoint": "<eindpunt van Azure AI Vision>",
+    "VisionKey": "<sleutel>"
+  }
+}
